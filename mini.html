@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>结构化谈判 · 一口价</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="mini.css">
+</head>
+<body class="mini-body">
+<div class="felt"></div>
+<div class="vignette"></div>
+
+<header class="mini-top">
+  <div class="brand">
+    <span class="brand-mark">谈</span>
+    <div>结构化谈判<small>三样货 · 一口价</small></div>
+  </div>
+  <div class="mini-top-right">
+    <button id="exportAllTop" class="mini-export">导出记录</button>
+    <div class="mini-round" id="roundTag">第 1 局</div>
+  </div>
+</header>
+
+<main id="play" class="mini-wrap">
+  <section class="mini-head card">
+    <div class="mini-pool" id="poolLine"></div>
+    <div class="opp-line">
+      <span class="opp-avatar">对</span>
+      <div class="opp-bubble">
+        <span class="opp-who">对手先开口</span>
+        <span id="oppLine">—</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="mini-ask card">
+    <div class="ask-head">
+      <div>
+        <p class="eyebrow">这一局，你想拿多少</p>
+        <h1>你要多少？</h1>
+      </div>
+      <div class="mini-best">满分 <b id="best">0</b></div>
+    </div>
+    <div id="sliders" class="sliders"></div>
+    <div class="score-line" id="preview"></div>
+    <div class="submit-row">
+      <button id="submitBtn" class="primary">报这个价</button>
+      <button id="giveUpBtn" class="mini-quiet">放弃（全部归零）</button>
+    </div>
+    <div id="gateHint" class="gate-hint"></div>
+  </section>
+</main>
+
+<section id="result" class="mini-wrap" hidden>
+  <div class="card mini-result">
+    <p class="eyebrow" id="resultEyebrow">本局结束</p>
+    <h1 id="resultTitle">本局结束</h1>
+    <div class="result-scores" id="resultScores"></div>
+    <div class="result-detail" id="resultDetail"></div>
+    <div class="result-actions">
+      <button id="againBtn" class="primary">再来一局</button>
+      <button id="downloadBtn" class="ghost">下载本局记录</button>
+      <button id="exportAllBtn" class="ghost">导出全部记录</button>
+    </div>
+    <p class="mini-foot" id="resultFoot"></p>
+  </div>
+</section>
+
+<div id="toast" class="toast" hidden></div>
+<script src="engine.js"></script>
+<script src="ai.js"></script>
+<script src="profile.js"></script>
+<script src="mini_core.js"></script>
+<script src="mini.js"></script>
+</body>
+</html>
